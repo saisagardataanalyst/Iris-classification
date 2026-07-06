@@ -10,7 +10,7 @@ This repository contains a basic machine learning project that uses Streamlit to
 ## Installation
 1. Clone the repository
 ```cmd
-git clone https://github.com/Yuvraj0014/iris-classification.git
+git clone https://github.com/saisagardataanalyst/Iris-classification
 cd iris-classification
 ```
 2. Setup a virtual Environment (Optional but recommended)
